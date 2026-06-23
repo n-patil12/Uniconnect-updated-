@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!DOCTYPE html>
+    <html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Profile Page" content="width=device-width, initial-scale=1.0">
+    <title>Discussion</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../Components/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gothic+A1&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <script src="test.js" type="module"></script>
+    <script src="../Components/components.js" type="module" defer></script>
+</head>
+<body>
+    
+    <navbar-component show-home></navbar-component>
+
+<!-- 
+    <input type="text" id="new-topic" placeholder="Enter topic">
+    <textarea id="new-post" placeholder="Write your post..."></textarea>
+    <button id="submit-post">Post</button> -->
+
+    <main class="discussion">
+        <h3 id="discussion-topic">
+            <blockquote id="editable-header" class="reply-text" contenteditable="true">
+                Enter a topic name...
+            </blockquote></h3>
+        <!-- friendList class contains banner for each friend -->
+        <div class="list" id="discussion-list">
+            <div id="placeholder">
+                <blockquote id="editable-post" class="reply-text" contenteditable="true">
+                    Write your post...
+                </blockquote></h3>
+                <div class="footer">
+                    <p></p>
+                    <div>
+                        <button id="submit-post">post</button>
+                    </div>
+                </div>
+            </div>
+
+            <hr>
+           
+            <div class="no-reply">
+                No replies yet
+            </div>
+
+            <div class="reply-section">
+                
+            </div>
+        <div>
+
+        <template class="temp-reply">
+            <div class="editable-reply">
+                <div class="name-field">
+                    <img class="avatar" src="../profiles/images/profile_pic.jpg" alt="Avatar">
+                    <div class="reply-text" id="user-name">User</div>
+                </div>
+
+                <blockquote id="editable-text" class="reply-text" contenteditable="true">
+                    Write your post...
+                </blockquote>
+
+                <div class="footer">
+                    <p></p>
+                    <div>
+                        <i id="reply-x" class="fa-solid fa-x"></i>
+                        <i id="reply-check" class="fa-solid fa-check"></i>
+                    </div>
+                </div>
+            </div>
+        </template>
+
+        <template class="temp-nested-reply">
+            <div class="editable-nested-reply">
+                <div class="name-field">
+                    <img class="avatar" src="../profiles/images/profile_pic.jpg" alt="Avatar">
+                    <div class="reply-text" id="user-name">User</div>
+                </div>
+
+                <blockquote id="editable-text" class="reply-text" contenteditable="true">
+                    Write your post...
+                </blockquote>
+
+                <div class="footer">
+                    <p></p>
+                    <div>
+                        <i id="reply-x" class="fa-solid fa-x"></i>
+                        <i id="reply-check" class="fa-solid fa-check"></i>
+                    </div>
+                </div>
+            </div>
+        </template>
+<!-- 
+            
+
+-->
+        <template class="initial-post-template">
+            <div class="initial-post">
+                <div class="name-field">
+                    <img class="avatar" src="../profiles/images/profile_pic.jpg" alt="Avatar">
+                    <div class="reply-text"><b id="name">Name</b></div>
+                </div>
+                <div class="post-text" id="post-text">
+                    Text
+                </div>
+                <div class="footer">
+                    <p id="date"></p>
+                    <i id='reply-button' class="fa-solid fa-reply"></i>
+                </div>
+            </div>
+        </template>
+
+        <template class="reply-template">
+            <div class="reply">
+                <div class="name-field">
+                    <img class="avatar" src="../profiles/images/profile_pic.jpg" alt="Avatar">
+                    <div class="reply-text" id="reply-name">Name</div>
+                </div>
+                <div class="reply-text" id="reply-text">Text</div>
+                <div class="footer">
+                    <p id="reply-date"></p>
+                    <i id="reply-button" class="fa-solid fa-reply"></i>
+                </div>
+            </div> 
+            <div id="nested-replies"></div>
+        </template>
+
+        <template class="nested-reply-template">
+            <div class="nested-reply">
+                <div class="name-field">
+                    <img class="avatar" src="../profiles/images/profile_pic.jpg" alt="Avatar">
+                    <div class="reply-text" id="nested-reply-name">Name</div>
+                </div>
+                <div class="reply-text" id="nested-reply-text">Text</div>
+                <div class="footer">
+                    <p id="nested-reply-date"></p>
+                    <i id="nested-reply-button" class="fa-solid fa-reply"></i>
+                </div>
+            </div>
+        </template>
+        
+        <dropdown-component></dropdown-component>
+
+    </main>
+</body>
+</html>
+</body>
+</html>

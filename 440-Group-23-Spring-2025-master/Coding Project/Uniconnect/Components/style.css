@@ -1,0 +1,131 @@
+/*navbar*/
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #384B70;
+    color: #fff;
+}
+
+.navbar-left {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    align-items: center;
+    display: flex;
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+}
+
+.navbar-right a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 40px;
+    position: relative;
+}
+
+.message-icon .fas {
+    font-size: 40px;
+}
+
+.group-message-icon .fas{
+    font-size: 40px;
+}
+
+.badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: red;
+    color: white;
+    padding: 5px;
+    border-radius: 50%;
+    font-size: 12px;
+}
+
+.fire{
+    height: 50px;
+    margin-right: 15px ;
+}
+
+.home-icon{
+    font-size: 40px;
+}
+
+.profile-icon .fas {
+    font-size: 40px;
+}
+
+/* dropdown */
+
+.dropdown-container {
+    position: relative;
+    display: inline-block;
+    margin-left: 40px;
+}
+  
+.dropdown {
+    display: none;
+    position: absolute;
+    background-color: white;
+    color: #384B70;
+    min-width: 200px;
+    box-shadow: 0px 8px 16px 0px black;
+    border-radius: 8px;
+    z-index: 1;
+}
+
+.dropdown p, .request {
+    border-bottom: #eee solid 1px;
+    padding: 10px;
+    margin: 0px;
+    font-size: medium;
+    opacity: 60%;
+}
+
+.dropdown a {
+    margin: 0px;
+}
+
+.request {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    opacity: 100%;
+    padding: 0px;
+}
+
+.check-button {
+    background-color: transparent; 
+    border: none; 
+    color: green; 
+    font-size: 21px;
+    cursor: pointer; 
+}
+
+.x-button {
+    background-color: transparent;
+    border: none; 
+    color: red; 
+    font-size: 21px;
+    cursor: pointer;
+    margin-right: 8px;
+}
+
+.dropdown a p{
+    color: black;
+    opacity: 100%;
+}
+
+.dropdown p:last-child, .request:last-child {
+    border-bottom: 0px;
+}
+
+.dropdown-container:hover .dropdown {
+    display: block;
+}
