@@ -10,9 +10,7 @@ Repository for CS 440 Group 23 for Spring 2025
 
                2) Then, within the "Coding Project" folder, you can right click and "Open
                   with Live Server" in order to open up certain pages.
-
 _________________________________________________________________________________________________________
-
 
 Note:  The presentation evaluation form and rubric are provided here for reference
        and planning purposes.  Hard copies will be handed out in class on 
